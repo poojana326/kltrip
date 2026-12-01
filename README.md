@@ -20,6 +20,10 @@ For arrival card...
 - **Reservation Under**: Win Htut Khaung Soe
 - **Provided Items**: Body wash, shampoo 
 - **Booking confirmation**: [link](https://drive.google.com/file/d/1hkR1OF-WIqpDdjJkZc_4aGF0aNK5bYXj/view?usp=sharing)
+- **Arrival guide**: [link](https://drive.google.com/file/d/1b4WvXtAXPOmSvWr7aZXWWnb7BePvE2Cc/view?usp=drive_link)
+- **Passwords**:
+<img width="2560" height="1845" alt="image" src="https://github.com/user-attachments/assets/dc642473-2075-4832-9b26-dcb16c147c5d" />
+
 
 # Bus
 - **Bus Number**: StarMart Express
